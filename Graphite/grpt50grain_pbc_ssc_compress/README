@@ -1,0 +1,10 @@
+Units: FEPX uses MPa, mm, s and K throughout (forces in N).
+Symmetric tensors are written as their six tensor components in the order 11, 22, 33, 23, 13, 12.
+
+FEPX position	Tensor component	Physical meaning
+1		11			Normal component along X
+2		22			Normal component along Y
+3		33			Normal component along Z
+4		23			Shear component in YZ plane
+5		13			Shear component in XZ plane
+6		12			Shear component in XY plane
