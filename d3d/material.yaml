@@ -1,0 +1,586 @@
+phase:
+  Zirconium:
+    lattice: hP
+    c/a: '1.593'
+    rho: '6511.0'
+    mechanical:
+      output: [F, P, F_e, L_p, O]
+      elastic: {type: Hooke, C_11: 176100000000.0, C_12: 86900000000.0, C_44: 50800000000.0, C_33: 190500000000.0, C_13: 68300000000.0}
+      plastic:
+        type: phenopowerlaw
+        references: [REF]
+        output: [xi_sl, gamma_sl]
+        N_sl: [3, 3, 0, 12, 6]
+        dot_gamma_0_sl: [0.001, 0.001, 0, 0.001, 0.001]
+        n_sl: [20, 20, 1, 20, 20]
+        a_sl: [2, 2, 1, 2, 2]
+        xi_0_sl: [318.e6, 260.e6, 0.0, 645.e6, 645.e6]
+        xi_inf_sl: [510.e6, 430.e6, 0.0, 1050.e6, 1050.e6]
+        h_0_sl-sl: [400.e6, 320.e6, 0.0, 900.e6, 900.e6]
+        h_sl-sl: [1.0, 1.0, 1.2, 1.4, 1.0, 1.1, 1.2, 1.4, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.3, -1.0, -1.0, -1.0, -1.0, 1.0, 1.1, 1.4, 1.4, 1.3, 1.3, 1.3, -1.0, -1.0, -1.0, -1.0, 1.4, 1.3, 1.4, 1.4, 1.4,
+          1.4, 1.5, 1.4, 1.5, 1.4, -1.0, -1.0, 1.4, 1.4, 1.4, 1.3, 1.0, 1.5, 1.4, 1.4, 1.3, -1.0, -1.0, -1.0, -1.0, 1.5, 1.4, 1.5, 1.4]
+homogenization:
+  SX:
+    N_constituents: 1
+    mechanical: {type: pass}
+material:
+- constituents:
+  - phase: Zirconium
+    O: [1.0, 0.0, 0.0, 0.0]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.4016581741332091, -0.21732406430198725, 0.8381981030718266, 0.2981021674426971]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3481388575105513, 0.2808422541116645, 0.19342607473662957, 0.873220085550434]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8922891421205879, -0.0776720328563234, 0.23389235171347567, -0.3782611663594498]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.4539029289682863, -0.04831040775878265, -0.5240482179437902, 0.7190352570257795]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.797130968880833, -0.35029928931365434, -0.4650227022232086, -0.16008283097970938]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.045327860897912776, -0.9045079873469365, -0.32983705528952606, 0.2664924066647073]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.36100189741775585, 0.269997677875369, 0.1890173561998084, 0.8723825554525511]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.2759253677311478, 0.30091662853983797, -0.9009206702420487, -0.14716086450298455]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.045327860897912776, -0.9045079873469365, -0.32983705528952606, 0.2664924066647073]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.21813617854252063, -0.40654999552081367, -0.8816110863181369, 0.09947663662311204]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8060099759375063, -0.39724620259714655, -0.40262976874758555, -0.17444954150020814]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.441139611489014, -0.09793741800154647, -0.5525206339977236, 0.700374938398902]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.4296514126036102, 0.058940424027280516, -0.5773955306620036, -0.6917659222849518]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5390555987357409, -0.7083606619108379, 0.447224891845497, -0.08737350995968372]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3445383427323054, -0.843072553189077, -0.15442571520181336, -0.3829813297419808]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.24068238602995448, -0.3839278467414691, -0.8732064861085092, 0.1793929490515637]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.737465895403364, -0.5439688053693581, -0.07668865306588983, 0.3928878241850814]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.06525440039834135, 0.5280771882915665, 0.6661023225089922, 0.5226701085606991]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.07121201504265158, -0.8842853182283615, -0.3612214060778639, 0.2872062336901155]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.09544677589543465, 0.46506989380820557, 0.6641097002090058, 0.5775449877998211]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5048786455293612, 0.7014293343124711, 0.5021700268594653, 0.030326661180635185]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5221239273926214, 0.7454357284069268, 0.40592922278296406, 0.0832685135531897]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8416207362288546, -0.35787261435022844, -0.3740578468388893, -0.1538910506364403]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8940099577039625, 0.0685863961628224, 0.2808930380271285, 0.3422589706281569]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.885712520434734, 0.12019389432747145, 0.28611937887558914, 0.34525709253163017]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5672531620240207, 0.7279508004843838, 0.3815699865591517, 0.05211360288009157]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7952271467586111, -0.3836342113761456, -0.4502312244465824, -0.13315562869549438]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.06628268548887731, -0.9051105700108194, -0.30799450364911063, 0.2855185587330707]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3640504435142969, -0.28806384892504766, 0.12985075689817668, -0.8761422683859634]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3677442570459976, 0.2290046369010434, 0.12224238156471753, 0.892960154674829]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3017660742224146, 0.32743653986159066, -0.8900495022310505, -0.09764441812065107]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5201464671196054, -0.7174057683417724, 0.45370680292320614, -0.09448149699357747]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7974706599792972, -0.3949307039954089, -0.423191809789364, -0.17023212869807436]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7040402236305676, 0.511262171004546, -0.08765050302509551, -0.4850316951802084]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5583411093812238, 0.7040980337744024, 0.4303270766279582, 0.08555566334732165]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.13575489859022843, 0.8742926856902111, -0.37282184995550344, -0.2796189826408618]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.02319146368475305, -0.4486804057466603, 0.7018144909340239, -0.5528150412445269]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5117945592454478, -0.7084518201273016, 0.48417987073994617, -0.041619712340671446]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.1303378065574421, 0.8720162160955137, -0.3427220467198184, -0.32425510595892815]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5651247478702065, -0.685132645131248, 0.45327954952489036, -0.07592712231217019]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7712606577350712, -0.421042481465832, -0.43742297084874887, -0.1911579744740308]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.2485157056234015, -0.3850111503513927, -0.8821506805236159, 0.10870388684551055]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.2873692384954575, -0.3579572903184314, -0.8863442481175805, 0.060657834640779236]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8012064654972625, 0.30315985695849224, -0.46288414208530115, 0.22781696991278996]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3187856530490198, -0.797975671862253, -0.16048080975236514, -0.48565053714303774]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7367283285355547, -0.5148573361812877, -0.057960603631976165, 0.43450415618280713]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5638674443403844, 0.6968918969591517, 0.43169930141728163, 0.10015439242264848]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.25123173391074743, -0.38666411029195763, -0.881384247408095, 0.10264156131506556]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.0930301885021374, 0.42102196842761974, 0.6895952649504731, 0.5818455608548336]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3430658687195021, -0.28372235551526415, 0.054120853302064564, -0.893799959688106]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5605562337863482, 0.698262859146565, 0.43563221644172995, 0.09181644895003784]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.4353923440855755, 0.031358093917717766, -0.5088842751999717, -0.7419480919253819]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7073129240690084, 0.5018405461425421, -0.04648152420652879, -0.4956853453550369]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.49048368642997203, -0.0682859101362052, -0.567192030888373, 0.658069895922658]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.440005154245999, -0.16835261356200049, 0.8377518532406876, 0.27608819992095235]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8461616083246792, 0.2888293981321042, -0.4081925516350293, 0.18430125382569243]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.32658314860971643, 0.7978904218131415, -0.2340522827833401, 0.44937050498104397]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.14672358945919856, -0.8836501211984075, -0.3411005805537154, 0.2851053236054472]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5426519636584669, -0.7061361949821227, 0.4506866206384874, -0.061498702841928224]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.37830860600327665, 0.7774170103275775, -0.17355295457139375, 0.4715768894217874]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5095367286485001, -0.7282998746879672, 0.453887711770848, -0.06274997841513182]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.2291399439183106, -0.38411993687687196, 0.3415877040644601, 0.8265982099102273]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7106489605026868, -0.5559914441883308, 0.003500921273804409, 0.4310908401671969]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7136740199711321, 0.5051304683633285, -0.04900098217631169, -0.4828162247636726]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.2759253677311478, 0.30091662853983797, -0.9009206702420487, -0.14716086450298455]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.16095538539566728, 0.3934010706746748, 0.28817433468690934, -0.8580702269231283]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.4447185821716386, -0.15066853253286924, 0.827883937758075, 0.30681030226806744]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.15086805768824757, -0.890037230607501, -0.30251857709351143, 0.3058677292805225]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.15904924770503273, 0.45881084660609933, 0.7025453681430085, 0.5202172138077154]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.27457670883609936, -0.4129493986640196, -0.8620259501996382, 0.10484124326891382]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8647133176129654, -0.11626527873880824, 0.3170803381919126, -0.3717705238916451]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.47901917330581645, -0.20412480812946468, 0.8019960243986608, 0.2927047508330946]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.28416547449814783, 0.37085189925496165, -0.8792874674236926, -0.09258726453383824]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.1842963954304727, -0.48903300104731284, 0.3408803351306036, 0.7814615535259819]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.18901814667750952, 0.4514912443217746, 0.3266584307723167, -0.8085308071636744]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5329211061082672, -0.6864490091657299, 0.49454493791386694, -0.014427642340248641]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3731011366740028, -0.27196709318557083, 0.13803253263931517, -0.876228544370665]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7774033875110761, -0.3582215740283204, -0.4722864230823481, -0.21039679550567691]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.36540820124480133, 0.7884462857050811, -0.1599784244163042, 0.46822665958078163]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8442177135668449, 0.33314143349540476, -0.4050547708430258, 0.11065202215006888]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8904808935182061, -0.1100524164474206, 0.24984155383634662, -0.36402121076901633]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.16563839395819302, 0.4595873548860695, 0.29884528293984375, -0.8197773371717354]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8422759030127279, 0.3362893568657914, -0.3748155863653842, 0.1923383681964135]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.1497874497065918, 0.42423631859865385, 0.30771976231601983, -0.8383888201618799]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.7107800907130358, -0.5473556619796018, -0.05876802905793034, 0.43788098920310126]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.01936673175956579, -0.43762676174787346, 0.677724897625104, -0.5905901372712427]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8017313375987296, 0.3729455602795061, -0.43917872393782836, 0.15893558387062937]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.10058178538390153, -0.8859240432973698, -0.3435241194865258, 0.29497978454062534]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.8422759030127279, 0.3362893568657914, -0.3748155863653842, 0.1923383681964135]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.4431276940459842, -0.2082398370900196, 0.8121601176772482, 0.3172852979144936]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.802619473416584, -0.39903442979401815, -0.40469989217574304, -0.18108424007734664]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.21133065666027773, 0.45316456863212967, 0.28172786542245626, -0.8189081982350024]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.07171225942234277, -0.43851335244719086, 0.7318828597412144, -0.516634175399857]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.2835189553730106, 0.8206929216929996, -0.2252820970914923, 0.44195939514537336]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.1113318710176758, -0.8901194277580438, -0.35523738644450736, 0.26286692088483127]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5313859730864491, -0.7044879390867809, 0.47029655980464846, -0.012117636904133637]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.5550606591884993, 0.6825749765154278, 0.47531686484730545, 0.008540728769847515]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.3680048299923731, -0.32033001857519666, 0.1573082999965141, -0.8586123823088655]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.6714296879415326, -0.5541654309956263, -0.04334810907052601, 0.4901058974141994]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.23543278892867273, -0.4504797811870116, 0.3087446659121383, 0.8039378706776856]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.33694970099056254, -0.3940624626154685, -0.8471604338188949, 0.11618465445825786]
+    v: 1.0
+  homogenization: SX
+- constituents:
+  - phase: Zirconium
+    O: [0.2385437108332833, 0.3592459377813733, -0.8968905608843382, -0.09811511609352527]
+    v: 1.0
+  homogenization: SX

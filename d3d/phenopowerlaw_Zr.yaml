@@ -1,0 +1,36 @@
+type: phenopowerlaw
+
+references:
+      - REF
+
+output: [xi_sl, gamma_sl]
+
+# https://damask-multiphysics.org/documentation/crystal_structures/hexagonal.html#hexagonal-hp
+# Slip systems: basal  prism pyr<a> pyr<c+a> pyr<c+a>
+N_sl: [3, 3, 0, 12, 6] # basal, prism, 1. pyr<a>, -, 2. pyr<c+a>
+#     basal  prism pyr(a) pyr(c+a) pyr(c+a)
+dot_gamma_0_sl: [0.001, 0.001, 0, 0.001, 0.001]
+# Rate sensitivity exponent
+n_sl: [20, 20, 1, 20, 20]
+# Saturation exponent
+a_sl: [2, 2, 1, 2, 2]
+
+# REF:
+# Initial CRSS (shear resistance)
+xi_0_sl:   [318.e6, 260.e6, 0.0, 645.e6, 645.e6]
+# Saturation CRSS (shear resistance)
+xi_inf_sl: [510.e6, 430.e6, 0.0, 1050.e6, 1050.e6]
+# slip hardening modulus (parameter)
+h_0_sl-sl: [400.e6, 320.e6, 0.0, 900.e6, 900.e6]
+
+# Hardening interaction matrix (Slip-Slip)
+# https://damask-multiphysics.org/documentation/crystal_structures/hexagonal.html#hexagonal-hp
+# unused entries are indicated by -1.0
+#           1    2    3    4    5    6    7    8    9   10
+h_sl-sl: [1.0, 1.0, 1.2, 1.4, 1.0, 1.1, 1.2, 1.4,-1.0,-1.0,
+         -1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0, 1.4,
+          1.4, 1.4, 1.4, 1.4, 1.3,-1.0,-1.0,-1.0,-1.0, 1.0,
+          1.1, 1.4, 1.4, 1.3, 1.3, 1.3,-1.0,-1.0,-1.0,-1.0,
+          1.4, 1.3, 1.4, 1.4, 1.4, 1.4, 1.5, 1.4, 1.5, 1.4,
+         -1.0,-1.0, 1.4, 1.4, 1.4, 1.3, 1.0, 1.5, 1.4, 1.4,
+          1.3,-1.0,-1.0,-1.0,-1.0, 1.5, 1.4, 1.5, 1.4]

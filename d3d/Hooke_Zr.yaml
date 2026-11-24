@@ -1,0 +1,19 @@
+type: Hooke
+
+references:
+  - Experimental data from
+    Modified embedded-atom method interatomic potentials for Ti and Zr
+    Young-Min Kim, Byeong-Joo Lee, and M. I. Baskes
+    Phys. Rev. B 74, 014101, doi.org/10.1103/PhysRevB.74.014101
+
+C_11: 176.1e+9
+
+C_33: 190.5e+9
+
+C_44: 50.8e+9
+
+C_66: 44.6e+9
+
+C_12: 86.9e+9
+
+C_13: 68.3e+9
